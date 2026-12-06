@@ -7,5 +7,7 @@ Design that machines can read. Free files from the Kushal FM reels on Instagram 
 | NOTES | [review-calls.md](review-calls.md) | Replaced by another designer's agent? |
 | TASTE | [taste-file.md](taste-file.md) | How I keep AI from looking like AI |
 | EMPTY | [ugly-data-test.md](ugly-data-test.md) | AI demos skip the hard screens |
+| TOKENS | [tokens-guide.md](tokens-guide.md) | The first code a designer should learn |
+| INSPO | [inspo-to-system.md](inspo-to-system.md) | Turn your inspiration into a design system |
 
 Use them, change them, share them. If one helps, tell me what you changed.
