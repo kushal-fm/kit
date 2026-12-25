@@ -45,15 +45,15 @@ From the rules, write tokens in two layers. Primitives are the raw values named 
 
 ```json
 {
-  "clay":   { "600": { "$type": "color", "$value": "#9C4F2E" } },
-  "sand":   { "100": { "$type": "color", "$value": "#F3E6D8" } },
-  "coral":  { "500": { "$type": "color", "$value": "#E2614B" } },
+  "clay":   { "600": { "$type": "color", "$value": { "colorSpace": "srgb", "components": [0.612, 0.31, 0.18], "hex": "#9C4F2E" } } },
+  "sand":   { "100": { "$type": "color", "$value": { "colorSpace": "srgb", "components": [0.953, 0.902, 0.847], "hex": "#F3E6D8" } } },
+  "coral":  { "500": { "$type": "color", "$value": { "colorSpace": "srgb", "components": [0.886, 0.38, 0.294], "hex": "#E2614B" } } },
   "color": {
     "bg":     { "default": { "$type": "color", "$value": "{sand.100}" } },
     "action": { "primary": { "$type": "color", "$value": "{coral.500}" } }
   },
-  "radius": { "control": { "$type": "dimension", "$value": "4px" } },
-  "space":  { "inset":   { "md": { "$type": "dimension", "$value": "24px" } } }
+  "radius": { "control": { "$type": "dimension", "$value": { "value": 4, "unit": "px" } } },
+  "space":  { "inset":   { "md": { "$type": "dimension", "$value": { "value": 24, "unit": "px" } } } }
 }
 ```
 
