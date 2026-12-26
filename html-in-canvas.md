@@ -49,7 +49,7 @@ canvas.requestPaint();
 
 ```js
 const size = canvas.getElementImageDefaultSize(card); // canvas pixels, can be fractional
-const w = Math.round(size.width), h = Math.round(size.height);
+const w = Math.ceil(size.width), h = Math.ceil(size.height);
 gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, w, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
 // in paint:
 gl.texElementSubImage2D(gl.TEXTURE_2D, 0, 0, 0, card);
